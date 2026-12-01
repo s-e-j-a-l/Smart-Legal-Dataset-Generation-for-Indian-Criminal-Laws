@@ -1,0 +1,1 @@
+# Smart-Legal-Dataset-Generation-for-Indian-Criminal-Laws
